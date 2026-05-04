@@ -23,7 +23,7 @@ In addition, it is impossible to remember them all, given the huge number of eve
 
 ### Event ID databases
 
-- [EventTracker Knowledgebase](https://kb.eventtracker.com/) - Database
+- [Windows Security Event Log Database](https://system32.eventsentry.com) - Database
 - [MyEventlog.com](https://www.myeventlog.com/) - Database
 
 ### Event ID documentation
